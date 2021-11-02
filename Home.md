@@ -2,8 +2,8 @@ Welcome to the bindbc-raylib3 wiki.
 
 ## Getting started
 - [Compile raylib](https://github.com/o3o/bindbc-raylib3/wiki/compile-raylib)
-- [Add bindbc-raylib3 to your project] (https://github.com/o3o/bindbc-raylib3/wiki/load-bindbc-raylib)
-- [bindbc-raylib3 versions] (https://github.com/o3o/bindbc-raylib3/wiki/version)
+- [Add bindbc-raylib3 to your project](https://github.com/o3o/bindbc-raylib3/wiki/load-bindbc-raylib)
+- [bindbc-raylib3 versions](https://github.com/o3o/bindbc-raylib3/wiki/version)
 
 
 ## Examples
