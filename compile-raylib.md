@@ -4,8 +4,8 @@ $ cd ~/cc
 $ git clone https://github.com/raysan5/raylib.git
 ```
 
-Create a branch for desidered raylib version (see also [version](version), for example
-raylib official version 3.7.0)
+Create a branch for desidered raylib version (see also [version](version)), for example
+raylib official version 3.7.0
 
 ```
 $ git clone -b v3.7.0 3.7.0
