@@ -3,6 +3,10 @@
 - [Add bindbc-raylib3 to your project](https://github.com/o3o/bindbc-raylib3/wiki/load-bindbc-raylib)
 - [bindbc-raylib3 versions](https://github.com/o3o/bindbc-raylib3/wiki/version)
 
+# Bindings
+- [The dynamic binding](https://github.com/o3o/bindbc-raylib3/wiki/the-dynamic-binding)
+- [The static binding](https://github.com/o3o/bindbc-raylib3/wiki/the-static-binding)
+
 
 # Examples
 - [Core](https://github.com/o3o/bindbc-raylib3/tree/master/examples/core)

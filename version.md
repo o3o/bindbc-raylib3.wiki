@@ -25,4 +25,4 @@ Date:   Mon Nov 1 11:52:15 2021 +0100
 | bindbc version | raylib declared version | raylib git describe | raylib commit |
 | ---            | ---                     | ---                 | ---           |
 | 0.1.0          | 3.7.0                   | 3.7.0               | b6c8d343      |
-| 0.2.0          | 4.0.0                   | 3.7.0-567-g13376de0 | 13376de0      |
+| 0.3.0          | 4.0.0                   | 3.7.0-567-g13376de0 | 13376de0      |
