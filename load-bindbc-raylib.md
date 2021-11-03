@@ -1,9 +1,13 @@
-The dynamic bindings require no special configuration when using DUB to manage your project. There is no link-time dependency.
+The dynamic bindings require no special configuration when using DUB to manage your project.
+
+There is no **link-time** dependency.
+
 At runtime, the raylib shared libraries are required to be on the shared library search path of the user's system.
 On Windows, this is typically handled by distributing the raylib DLLs with your program.
 On other systems, it usually means installing the raylib runtime libraries through a package manager.
 
-To use raylib, add `bindbc-raylib3` as a dependency to your project's package config file. For example, the following is configured to compile raylib as a dynamic binding that is not `-betterC` compatible:
+To use raylib, add `bindbc-raylib3` as a dependency to your project's package config file.
+For example, the following is configured to compile raylib as a dynamic binding that is not `-betterC` compatible:
 
 __dub.json__
 ```
