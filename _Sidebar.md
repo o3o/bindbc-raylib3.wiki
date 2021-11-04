@@ -10,6 +10,6 @@
 
 # Examples
 - [Core](https://github.com/o3o/bindbc-raylib3/tree/master/examples/core)
-- [Shape](https://github.com/o3o/bindbc-raylib3/tree/master/examples/shape)
-- [Text](https://github.com/o3o/bindbc-raylib3/tree/master/examples/text)
+- [Shape](https://github.com/o3o/bindbc-raylib3/tree/master/examples/shapes)
+- [Text](https://github.com/o3o/bindbc-raylib3/tree/master/examples/text) to do
 - [Texture](https://github.com/o3o/bindbc-raylib3/tree/master/examples/textures)
