@@ -17,7 +17,8 @@ $ git describe --tags
 
 ## Available version
 
-| bindbc version | raylib declared version | raylib `git describe` | raylib commit |
-| ---            | ---                     | ---                 | ---           |
-| 0.1.0          | 3.7.0                   | 3.7.0               | b6c8d343      |
-| 0.4.0          | 4.0.0                   | 3.7.0-567-g13376de0 | 13376de0      |
+| bindbc version | note               | raylib declared version | raylib `git describe` | raylib commit      |
+| ---            | ---                | ---                     | ---                   | ---                |
+| 1.4.0          | Static binding     | 4.0.0                   |                       | 4.0.0-17-g3f595fda | 3f595fda |
+| 0.4.0          | First raylib 4.0.0 | 4.0.0                   | 3.7.0-567-g13376de0   | 13376de0           |
+| 0.1.0          |                    | 3.7.0                   | 3.7.0                 | b6c8d343           |
