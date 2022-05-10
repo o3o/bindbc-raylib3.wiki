@@ -5,17 +5,18 @@ $ git clone https://github.com/raysan5/raylib.git
 ```
 
 Create a branch for desidered raylib version (see also [version](version)), for example
-raylib official version 3.7.0
+raylib official version 4.0.0
 
 ```
-$ git clone -b v3.7.0 3.7.0
+$ git checkout -b v4.0.0 4.0.0
 $ git describe --tags
-3.7.0
-
+4.0.0
+```
+```
 $ git log
-commit b6c8d343dca2ef19c23c50975328a028124cf3cb (HEAD -> v3.7.0, tag: 3.7.0)
+commit 0851960397f02a477d80eda2239f90fae14dec64 (HEAD -> v4.0.0, tag: 4.0.0)
 Author: Ray <raysan5@gmail.com>
-Date:   Mon Apr 26 18:00:33 2021 +0200
+Date:   Thu Nov 4 20:08:45 2021 +0100
 
 ```
 
