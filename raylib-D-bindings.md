@@ -14,7 +14,7 @@ From [dub](https://code.dlang.org/search?q=raylib) (alphabetical order):
 ## Code
 | Package        | Raylib ver. | Static bind. | Dynamic bind. | Dep.           |
 | ---            | ---         | ---          | ---           | ---            |
-| bindbc-raylib3 | 4.2.0       | [x]          | [x]           | bindbc-raylib3 |
+| bindbc-raylib3 | 4.2.0       | [x]          | [x]           | bindbc-loader |
 | dlang_raylib   | 4.0.0       | [x]          | [ ]           | none           |
 | dray           | 4.0.0       | [x]          | [ ]           | none           |
 | dynalib-raylib | 4.0.0       | [?]          | [x]           | dynalib        |
