@@ -6,6 +6,7 @@
 # Bindings
 - [The dynamic binding](https://github.com/o3o/bindbc-raylib3/wiki/the-dynamic-binding)
 - [The static binding](https://github.com/o3o/bindbc-raylib3/wiki/the-static-binding)
+- [Raylib D binding list](https://github.com/o3o/bindbc-raylib3/wiki/raylib-D-binding)
 
 
 # Examples
