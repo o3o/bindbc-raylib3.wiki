@@ -3,7 +3,7 @@ Welcome to the bindbc-raylib3 wiki.
 ## Getting started
 - [Compile raylib](https://github.com/o3o/bindbc-raylib3/wiki/compile-raylib)
 - [Add bindbc-raylib3 to your project](https://github.com/o3o/bindbc-raylib3/wiki/load-bindbc-raylib)
-- [bindbc-raylib3 versions](https://github.com/o3o/bindbc-raylib3/wiki/version)
+- [bindbc-raylib3 versions](https://github.com/o3o/bindbc-raylib3/wiki/bindbc-raylib3-versioning)
 
 ## Bindings
 - [The dynamic binding](https://github.com/o3o/bindbc-raylib3/wiki/the-dynamic-binding)
