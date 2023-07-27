@@ -29,3 +29,10 @@ $ cd raylib/src
 $ make RAYLIB_LIBTYPE=SHARED
 $ sudo make install RAYLIB_LIBTYPE=SHARED
 ```
+On [raspberry](https://github.com/raysan5/raylib/wiki/Working-on-Raspberry-Pi):
+```
+$ cd raylib/src
+$ make RAYLIB_LIBTYPE=SHARED PLATFORM=PLATFORM_DRM
+$ sudo make install RAYLIB_LIBTYPE=SHARED
+```
+
