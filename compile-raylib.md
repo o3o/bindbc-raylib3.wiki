@@ -5,21 +5,21 @@ $ git clone https://github.com/raysan5/raylib.git
 ```
 
 Create a branch for desidered raylib version (see also [version](bindbc-raylib3-versioning)), for example
-raylib official version 4.5.0
+raylib official version 5.0.0
 
 ```
-$ git checkout -b v4.5.0 4.5.0
+$ git checkout -b v5.0.0 5.0
 $ git describe --tags
-4.5.0
+5.0
 ```
 
 ```
 $ git log
-commit fec96137e8d10ee6c88914fbe5e5429c13ee1dac (HEAD -> v4.5.0, tag: 4.5.0)
-Author: ashn <60763262+ashn-dot-dev@users.noreply.github.com>
-Date:   Sat Mar 18 12:37:04 2023 -0400
+ commit ae50bfa2cc569c0f8d5bc4315d39db64005b1b08 (HEAD -> v5.0, tag: 5.0)
+ Author: Ray <raysan5@gmail.com>
+ Date:   Wed Nov 15 11:30:50 2023 +0100
 
-    Update Makefile comment to indicate arm64 as a supported Linux desktop platform (#2965)
+  Updated Npp intellisense data for raylib 5.0
 ```
 
 Finally compile as shared library (see [raylib wiki](https://github.com/raysan5/raylib/wiki)) and install:
